@@ -27,7 +27,7 @@
     "nuxt": "^4.6.4"
   },
   "devDependencies": {
-    "@babel/core": "^7.29.16",
+    "@babel/core": "^7.29.21",
     "@babel/preset-env": "^7.29.20",
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
