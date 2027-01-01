@@ -28,7 +28,7 @@
   },
   "devDependencies": {
     "@babel/core": "^7.29.16",
-    "@babel/preset-env": "^7.29.7",
+    "@babel/preset-env": "^7.29.20",
     "@commitlint/cli": "^21.2.4",
     "@commitlint/config-conventional": "^21.2.4",
     "@nuxt/test-utils-edge": "^3.8.0-28275051.7cb8d079",
